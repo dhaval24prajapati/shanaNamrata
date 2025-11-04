@@ -1,0 +1,779 @@
+@charset "utf-8";
+/* CSS Document */
+/*@media (min-width: 981px) and (max-width: 1024px) { }*/
+@media screen and (max-width: 768px) {
+.full_mob_visible{
+	transform: scale(0,1) !important;
+}
+}
+@media screen and (max-width: 767px) {
+	.page-loader{
+	display:none !important	
+	}
+#section_content .paragraph.first.mb0{
+	margin-bottom:0px !important;	
+	margin-top: 10px !important;
+}
+.sec-eight-text-area p{
+font-size:15px;	
+}
+.mob_p0 {
+    padding: 0px !important;
+}
+.row.content.mob_p0 {
+    width: calc(100% - 40px);
+}
+.works-imgs .work-year {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.morelink {
+    height: 30px;
+    margin-bottom: 0;
+}
+#inroom_services {
+    width: 100%;
+    background: #8f3775;
+    min-width: 0;
+}
+#inroom_services .usable_size {
+    padding: 10px 0;
+}
+.service_pic {
+    width: 100%;
+}
+.services-last-image {
+    padding: 0px 0 0 0px!important;
+}
+#style_details {
+    margin-top: 0px;
+}
+.services-taglines h1 { 
+    font-size: 30px;
+    text-align: left;
+    line-height: 1.2;
+    left: 0;
+	letter-spacing:1px
+}
+#rooms_detail .body_text {
+    font-size: 15px;
+}
+.contact-info {
+    padding: 0px 0 20px 0px;
+    width: 100%;
+}
+.big_subtitle_smaller {
+    margin-bottom: 20px;
+}
+.contact-info .box-icon{
+	margin: 0 auto 10px;	
+}
+.contact-tagline {
+    margin-top: 30px;
+}
+/*#rooms_detail .has_transition_1500{
+	 transform: scale(0,1) !important;
+}
+#rooms .has_transition_1500{
+	 transform: scale(0,1) !important;
+}*/
+.works-page .works-imgs .row{
+	width: 100%;
+    margin-left: 0;
+}
+#header img {
+    height: auto !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    left: 50px !important;
+    top: 0px !important
+}
+#slides { 
+    height: 32vh !important;
+}
+.services-taglines h1{
+	position:relative;	
+}
+.section_subtitle h2 {
+    padding-top: 5px;
+}	
+
+/*.section_subtitle h2:before {
+    content: "";
+    position: absolute;
+    left: 33%;
+    background: #333;
+    width: 9px;
+    height: 1px;
+    z-index: 11;
+    top: 20px;
+}*/
+.footer_logo{
+	display:none;	
+}
+.section_panel .info_data {
+    padding-left: 12px;
+    margin-bottom: 10px;
+    top: unset;
+    position: relative;
+    margin-top: 0px;
+}
+.form_input input {
+    font-size: 14px !important;
+    letter-spacing: 0px !important;
+    font-family: Geometria !important;
+    text-align: left !important;
+    margin: 0px !important;
+    margin-bottom: 10px !important;
+    padding: 11px 0px 11px 40px;
+}
+.book-form select, .big-input, .big-textarea, .big-select select {
+    padding: 11px 0px 11px 40px;
+}
+.submit {
+    font-size: 20px;
+}
+.sky-form .icon-prepend { 
+    left: 0;
+    line-height: 40px
+}
+.form_input {
+    max-width: 100%;
+}
+#book_form_container {
+    width: 70%;
+}
+.section-eight .container-dp-name {  
+    margin-top: 0;
+}
+#social_container {
+   margin-top: 15px;
+   width: 40%;
+}
+#socials_mobile { 
+    padding: 20px
+}
+.footer_logo {
+    margin-top: 30px;
+}
+.footer_text {
+    margin-top: 30px;
+}
+#testimonials {
+    padding: 30px 0;
+}
+.blog-title { 
+    font-size: 30px; 
+    padding-bottom: 10px;
+}
+.journal_container {
+    margin-top: 0;
+    display: block;
+}
+.journal_title { 
+    margin-top: 20px; 
+    margin-bottom: 20px;
+}
+#latest_journal {
+    padding: 30px 0 10px 0px;
+}
+.main-sec-name {
+    padding: 15px 20px 1px 20px;
+}
+.description_box {
+    padding: 20px 10px !important;
+}
+.location-name { 
+    font-size: 20px;
+}
+.more-btn a {
+    margin-top: 10px !important;
+    margin-bottom: 30px;
+}
+.data_container {
+    margin-top: 0;
+}
+.section_panel_title h1 {
+    font-size: 30px;
+    line-height: 1;
+    color: #8f3775;
+    font-weight: 300;
+    font-family: PhotoWallHeavy;
+    letter-spacing: 0.5px;
+    float: none;
+    margin-bottom: 30px;
+    margin-right:7px;
+	display:block
+}
+.big_subtitle_smaller {
+    font-size: 22px !important;
+    line-height: 30px !important;
+}
+.big_title {
+    font-size: 30px;
+}
+.image-grid:hover p{
+	display:block;	
+}
+.image-grid p{
+	display:none;	
+}
+#main{
+    height: 32vh;	
+}
+#header{
+	height: 32vh;
+}
+#scroll_mobile{
+display:none	
+}
+.home_about_bg{
+display:none	
+}
+.col_fourth{
+width:100%	
+}
+.box_title{
+margin-top:8px	
+}
+.work-big-font {
+    font-size: 25px;
+}
+.box_title h3 {
+    font-size: 30px;
+    line-height: 1;
+}
+#experience_box > .left{
+height:auto	
+}
+.location-head{
+    font-size: 30px;
+    line-height: 30px;
+    padding-bottom: 10px;
+}
+.location_image{
+width:100%	
+}
+
+.chapter .phone_ico{
+top:-27px;	
+}
+.image-grid{
+height:auto	 !important
+}
+.gallery.row{
+width:100% !important;
+
+    margin-left: 0 !important;
+    margin-right: 0 !important;	
+}
+#awards-sec img{
+width:100%
+}
+#scroll_down{
+display:none	
+}
+.body_text{
+width:100% !important;
+max-width:100% !important	
+}
+#location .body_text {
+    font-size: 15px;
+}
+#section_animation .section_pic img{
+width: 100% !important;
+    margin-left: 0 !important;	
+	    object-fit: contain;
+		    height: auto !important;
+			margin-top:-6px !important
+}
+#section_animation .section_panel .section_pic{
+left:0 !important	
+}
+#section_animation{
+height:300px !important;	
+}
+#section_animation .section_panel{
+height:300px;		
+}
+#section_animation .info {
+    bottom: 0px;
+}
+#rooms_detail .section_panel_title h1{
+margin-bottom:15px;	
+}
+#rooms .section_panel_title h1 {
+    margin-bottom: 15px;
+}
+#rooms #section_animation .info {
+    bottom: 13px;
+}	
+
+/*.section_panel_title{
+display:none	
+}
+*/.mob-none{
+display:none	
+}
+.mobile_copy {
+    
+    margin-top: 10px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.footer_text a{
+display:block	
+}
+.grid-sizer, .grid-item{
+	width:100% !important
+}
+.footer_text{
+padding:20px !important	
+}
+/*.mob_visible{
+	    transform: scale(0,1) !important;
+}
+#section_animation .section_panel .section_pic.first_run{
+width:100%	
+}*/
+.desc_text{
+top:6px	
+}
+.mobile_copy {
+    color: #333;
+}
+.first_panel .phone_ico{
+display:none	
+}
+#menu_mobile .copyright{
+display:none	
+}
+.mob-ord-2{
+order:2	
+}
+.mob-ord-1{
+order:1	
+}
+.mob-loca-head{
+width: 100%;
+    align-items: initial;
+    justify-content: center;	
+}
+#experience_box .section_subtitle h2 {
+	font-size: 14px !important;
+    letter-spacing: 0.5px;
+        font-family: Geometria !important;
+}
+.section_subtitle h2 {
+    font-size: 30px !important;
+    letter-spacing: 0.5px;
+    line-height:30px;
+    font-family: PhotoWallHeavy;
+}
+.book-form select {
+    padding: 8px 0px 14px 39px !important;
+	    margin: 0 0 10px 0 !important;
+}
+
+.image-grid p{
+font-size:30px !important;	
+}
+.work-small-font{
+	left:0
+}
+.grid-item{
+	margin-bottom: 0px;	
+}
+#rooms #footer_mobile, #dining #footer_mobile, #travel #footer_mobile, #lifestyle #footer_mobile, #photogallery #footer_mobile, #photogallery_detail #footer_mobile{
+display:block	
+}
+#section_panels .section_panel .paragraphs {
+    height: calc(100% - 240px);
+}
+#social_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#social_container .social_ico {
+	margin-top:0 !Important;
+}
+.footer_text {
+    position: initial;
+    top: 7px;
+    left: 0;
+}
+#footer.mobile_hidden {
+		display:none;
+	}
+#footer_mobile.mobile_only {
+		display:block;
+	}	
+.modal__wrapper--example-theme .modal__content {
+    width: 85%;
+}
+#rooms_detail .section_subtitle h2{
+	    font-size: 25px !important;
+    letter-spacing: 0.5px;
+	line-height:20px
+}
+
+#rooms_detail #section_animation .info {
+    bottom: 0;
+}
+.exp_data .desc_text {
+    width: 100%;
+    white-space: normal;
+    text-overflow: initial;
+}
+#experience_box > .right{
+order:2	
+}
+.modal__content h2{
+font-size:30px;	
+}
+.modal__content h6{
+font-size:15px	
+}
+.modal__content p {
+    text-align: center;
+    font-size: 15px;
+    line-height: 22px;
+}
+#footer_mobile.mobile_only .row{
+	background: #EAEAEC;
+}
+#socials_mobile{
+	    flex-direction: inherit;
+    justify-content: left;
+}
+}
+@media (min-width: 768px) and (max-width: 1023px){
+	
+	.page-loader{
+	display:none !important	
+	}
+	.responsive-banner{
+height: 50vh !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    left: 50px !important;
+    top: 0px !important;
+	    margin-top: 0px;	
+}
+#scroll_down {
+    display: none;
+}
+#section_animation .info {
+    bottom: 0;
+}
+.usable_size {
+    width: 100%; 
+    align-items: unset; 
+    text-align: center;
+}
+.usable_size .paragraph hr {
+    margin: 10px auto 15px;
+}
+#section_content .paragraph.first {
+    margin-top: 1.5vw !important;
+    margin-bottom: 1.5vw !important;
+}
+.section_panel .info_data {
+    top: calc(100% - 175px);
+    padding-left: 12px;
+}
+.section_panel_title h1 {
+    margin-bottom: 10px;
+    line-height: 52px;
+    font-size: 45px;
+    color: #8f3775;
+    font-weight: 300;
+    font-family: PhotoWallHeavy;
+}
+#section_animation .section_pic img {
+    left: 0 !important;
+    margin-left: 0px !important;
+    object-fit: cover;
+    height: 42vh !important;
+}
+#section_animation .section_panel .section_pic { 
+    left: 0px !important;
+}
+#section_animation {
+    height: 50vh !important;
+}
+#location .scroll-inner-page{
+	display:none;	
+}
+.form_input input {
+    font-size: 14px !important;
+    letter-spacing: 0px !important;
+    font-family: Geometria !important;
+    text-align: left !important;
+    margin: 0px !important;
+      margin-bottom: 20px !important;
+    padding: 11px 0px 11px 40px;
+}
+.book-form select, .big-input, .big-textarea, .big-select select {
+    padding: 11px 0px 11px 40px;
+}
+.submit {
+    font-size: 20px;
+}
+.sky-form .icon-prepend { 
+    left: 0;
+    line-height: 40px
+}
+.form_input {
+    max-width: 100%;
+    width: 100%;
+}
+#book_form_container {
+    width: 60%;
+}
+.footer_text { 
+    padding: 0 160px;
+}
+.mobile_copy { 
+    margin-bottom: 25px;
+}
+.footer_logo{
+	display:none;	
+}
+.section-eight .container-pe-quote .li-quote-9 {
+    left: -100px;
+}
+.section-eight .container-dp-name { 
+    margin-top: 50px;
+    height: 245px;
+}
+#social_container { 
+    width: 20%;
+	    margin-left: -70%;
+}
+#latest_journal {
+    padding: 20px 0;
+}
+#header {
+    height: 50vh;
+}
+.home_about_bg{
+	display:none;	
+}
+.col_fourth {
+    width: 40%;
+}
+.pic_box { 
+    height: auto;
+	max-width: 100%;
+}
+.journal_container a {
+    width: 33.33%;
+    float: left;
+}
+.journal_container{
+	display:block;	
+    margin-top: 10px;
+}
+.location-name { 
+    font-size:15px;
+}
+.journal_title { 
+    max-width: 100%;
+}
+#testimonials {
+    padding: 50px 0 150px;
+}
+#experience_box > .left {
+    height: 430px;
+}
+.services-taglines h1{
+    transform: translateY(-38%);    
+}
+.service_pic {
+    width: 100%;
+}
+#style_details {
+    margin-top: 0;
+}
+.block_title .desc_title {
+    font-size: 30px;
+}
+.modal__wrapper--example-theme .modal__content {
+    width: 60%;
+}
+#sitemap_button .block_title,#sitemap_button .download_item {
+    display: none;
+}
+.gallery.row{
+width:100%;
+margin: 0 !important;
+	
+}
+.work-big-font {
+    font-size: 40px;
+}
+.section_panel_title h1 {
+    margin-bottom: 30px;
+}
+#experience_box .section_subtitle.no_overflow{
+	overflow: visible;
+}
+.first_panel .copyright{
+display:none	
+}
+.body_text{
+	width: 100% !important;
+    max-width: 100% !important;
+}
+.mob-ord-2{
+order:2	
+}
+#inroom_services .usable_size{
+display:none	
+}
+#rooms .row.stripe{
+	margin-left:0;
+	    width: 100%;
+}
+#rooms .container{
+width:100%	
+}
+.mob-full-width{
+width:100%	
+}
+}
+/*not working 1024-1279*/
+@media (min-width:1024px) and (max-width:1279px){
+	
+.panel_name.subsection .top_container {
+    left: 20px !important;
+}
+
+
+#right_content {
+    max-width: 360px;
+    background: #fff;
+}
+.banner-n { 
+    display: none !important;
+}
+.c_letter { 
+    display: none !important; 
+}
+}
+/*@media (min-height:801px) and (max-height:960px){
+
+.panel_name.subsection .section_top {
+     margin-left: 20px;
+}
+.section_pic img {
+    margin-left: 0 !important;
+    object-fit: cover;
+}
+#right_content {
+    max-width: 360px;
+    background: #fff;
+}
+.banner-n { 
+    display: none !important;
+}
+.c_letter { 
+    display: none !important; 
+}
+#latest_journal { 
+    padding: 50px 0;
+}
+.footer_text {
+    left: 10px;
+}
+.form_input input {
+    font-size: 14px !important;
+    letter-spacing: 0px !important;
+    font-family: Geometria !important;
+    text-align: left !important;
+    margin: 0px !important;
+      margin-bottom: 20px !important;
+    padding: 11px 0px 11px 40px;
+}
+.book-form select, .big-input, .big-textarea, .big-select select {
+    padding: 11px 0px 11px 40px;
+}
+.submit {
+    font-size: 20px;
+}
+.sky-form .icon-prepend { 
+    left: 0;
+    line-height: 40px
+}
+.form_input {
+    max-width: 100%;
+}
+#book_form_container {
+    width: 60%;
+}
+}*/
+
+@media (min-width:1024px) and (max-width:1280px){
+	#location .body_text{
+		    max-width: 100% !important;
+	}
+.page-loader{
+	display:none !important	
+	}
+.section_pic img { 
+    object-fit: cover;
+    margin-left: 0px !important;
+    left: 0px !important;
+}		
+.panel_name.location .name_container {
+    left: 20px;
+    top: 175px;
+}
+.services-taglines h1 {
+    font-size: 50px;
+    line-height: 1.3;
+}
+#section_content .paragraph.first {
+    margin-bottom: 110px;
+    margin-top: 60px;
+}
+.menu-location{
+display:none	
+}
+}
+@media (min-width:1280px) and (max-width:1365px){
+.panel_name.subsection .top_container { 
+    left: 20px;
+}
+.footer_text {	 
+    left: 20px;
+}
+.menu-location{
+display:none	
+}
+}
+@media (min-width:1366px) and (max-width:1440px){
+.panel_name.subsection .top_container { 
+    left: 20px;
+}
+.footer_text {	 
+    left: 20px;
+}
+.menu-location{
+display:none	
+}
+}
+@media (min-width:1140px) and (max-width:1559px){
+.menu-location{
+display:none	
+}	
+}
+
+@media screen and (max-width: 321px){
+ #section_animation .info {
+    bottom: 0;
+}   
+}
+
